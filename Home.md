@@ -289,6 +289,10 @@ VERBOSE = 0 # control verbose level of simulation_load/store/init/run()
 
 # License
 
+# Case Study
+
+The input data of the case study is available on request.
+
 ```
 MIT License
 
